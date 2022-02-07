@@ -79,6 +79,7 @@ A00215L6
 ## Process
 
 1. Ensure at least one free TeraPack is available for moves with the magazine-compaction command.
+
 a.	From the bin/ directory of spectra_xml-1.6/ execute the magazine compaction command.
 
 `./slxml --http -e 10.10.10.10 -u su -p somepass -c magazine-compaction --partition Partition 1 --moves 30 --output-format move-queue`
